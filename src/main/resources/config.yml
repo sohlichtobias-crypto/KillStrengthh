@@ -1,0 +1,13 @@
+# KillStrength config
+
+# Extra attack damage added per kill (2.0 = one heart). Vanilla Strength I potion is +3.0.
+damage-per-kill: 1.0
+
+# Maximum kills that count (0 = unlimited)
+max-strength: 0
+
+# Tell players when they gain / lose strength
+messages:
+  gain: "&c+1 Strength &7(you now have &c%strength%&7)"
+  lose: "&7You died and lost all your strength."
+  killer-broadcast: false

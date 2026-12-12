@@ -1,0 +1,14 @@
+name: KillStrength
+version: 1.0.0
+main: dev.killstrength.KillStrength
+api-version: '26.4'
+description: Gain +1 strength for every player kill, lose it all when you die.
+commands:
+  strength:
+    description: Check or manage kill strength.
+    usage: /strength [check <player> | set <player> <amount> | reload]
+    aliases: [ks]
+permissions:
+  killstrength.admin:
+    description: Allows set and reload.
+    default: op
